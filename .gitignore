@@ -1,0 +1,11 @@
+.venv/
+travel-agent-env/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+*.egg-info/
+.DS_Store
+.workbuddy/
+.codex/
